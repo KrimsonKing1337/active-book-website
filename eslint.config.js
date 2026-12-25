@@ -98,12 +98,6 @@ export default defineConfig([globIgnores, {
       code: 120,
     }],
 
-    'max-lines': ['warn', {
-      max: 150,
-      skipBlankLines: true,
-      skipComments: true,
-    }],
-
     'import/no-default-export': 'warn',
     'no-negated-in-lhs': 0,
     'no-native-reassign': 0,
